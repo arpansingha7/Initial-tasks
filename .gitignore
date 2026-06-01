@@ -1,12 +1,29 @@
 # Ignore sensitive environment variable files
 .env
 *.env
+.env.*
 
 # Python caching
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.ipynb_checkpoints/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Local databases and vector storages (generated data assets)
+chroma_db_storage/
+*.sqlite3
+*.db
+*.sqlite
+
+# Application logs (generated dynamically)
+*.log
+*.jsonl
+logs/
 
 # Operating system files
 .DS_Store
