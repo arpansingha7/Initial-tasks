@@ -1,0 +1,22 @@
+VOIZ ENTERPRISE CREDIT PRODUCTS
+OFFICIAL PRICING SHEET & PROCESSING FEES
+EFFECTIVE DATE: 01 MAY 2026
+
+Below is the standard pricing structure for our various loan tiers, including flat late payment fees, daily interest rates, and loan processing fees. All fees are applied dynamically based on the borrower's loan tier.
+
+| Loan Tier | Loan Amount Range | Standard Processing Fee | Daily Interest Rate | Late Fee Flat | Restructuring Fee |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Tier A | $1,000 - $3,000 | 2.5% of principal | 0.04% per day (14.6% annual) | $15.00 flat fee | $25.00 fee |
+| Tier B | $3,001 - $6,000 | 3.0% of principal | 0.05% per day (18.25% annual) | $30.00 flat fee | $25.00 fee |
+| Tier C | $6,001 - $10,000 | 3.5% of principal | 0.06% per day (21.9% annual) | $50.00 flat fee | $25.00 fee |
+| Tier D | > $10,000 | 4.0% of principal | 0.08% per day (29.2% annual) | $100.00 flat fee | $25.00 fee |
+
+ADDITIONAL PRICING CLAUSES & TERMS:
+1. LOAN FORECLOSURE CHARGES:
+A flat foreclosure penalty of 2.0% is charged on the remaining outstanding principal amount if the borrower prepays the loan in full before the tenure ends. Foreclosure is only permitted after successful clearance of a minimum of 3 consecutive monthly EMIs.
+
+2. LOAN RESTRUCTURING:
+A flat restructuring administrative fee of $25.00 is charged on all approved loan restructuring plans. Restructuring plans require a minimum payment of 10% of the total outstanding amount before approval.
+
+3. BOUNCE CHARGES:
+A fee of $20.00 is charged for every failed auto-debit (NACH / auto-pay bounce) due to insufficient funds or incorrect banking details.

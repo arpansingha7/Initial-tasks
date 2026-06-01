@@ -1,0 +1,22 @@
+{
+  "sequence": ["voice", "whatsapp", "sms"],
+  "rules": {
+    "ANSWERED": {
+      "action": "restart",
+      "delay_minutes": 0
+    },
+    "NO_ANSWER": {
+      "action": "next",
+      "voice_to_whatsapp_delay": 120,
+      "whatsapp_to_sms_delay": 360
+    },
+    "CALLBACK_REQUESTED": {
+      "action": "hold_for_callback",
+      "delay_minutes": 0
+    },
+    "DNC": {
+      "action": "remove",
+      "delay_minutes": 0
+    }
+  }
+}

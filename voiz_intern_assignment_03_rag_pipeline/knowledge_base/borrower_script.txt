@@ -1,0 +1,26 @@
+VOIZ TELEPHONY COLLECTION AGENT CALL SCRIPT
+VERSION 4.2 | SECURITY STATUS: SECURE
+
+1. PHASE 1: GREETING & MANDATORY IDENTITY VERIFICATION
+Agent: "Hello, my name is VOIZ, and I am calling on behalf of VOIZ Enterprise Credit Services. Am I speaking with [Borrower Name]?"
+Borrower: "Yes, this is [Borrower Name]." / "Who is this?"
+Agent: "Thank you for confirming. To ensure security and comply with privacy regulations, could you please verify your date of birth?"
+Borrower: [Verifies DOB]
+Agent: "Thank you, you are verified. I can now proceed to share details of your loan account."
+
+* CRITICAL HANDLING INSTRUCTION: Refusal to Verify
+If the caller refuses to verify, say:
+Agent: "I completely understand your privacy concerns. However, under strict financial compliance guidelines, I cannot discuss any account details until identity verification is completed. I can send a secure verification OTP to your registered mobile number, or you can call us back at our toll-free support number."
+
+2. PHASE 2: PITCH & EXPLAIN OUTSTANDING
+Agent: "As of today, your loan account [Account Number] has an outstanding monthly installment of $150.00, which was due on the 5th of this month. Your account is currently in delinquency by [DPD Count] days. We need to schedule a payment today to avoid further late fees and potential credit score impact."
+
+3. PHASE 3: NEGOTIATE & OBJECTION HANDLING
+Scenario A: Borrower claims they cannot pay due to financial hardship (e.g. job loss, medical event):
+Agent: "I am very sorry to hear about your situation. We want to support you through this. While late fees are automatically applied, we can offer an interest-free payment extension of up to 7 calendar days, or if you can make a part payment of at least 10% today, we can initiate a formal loan restructuring plan. Which option works best for you?"
+
+Scenario B: Borrower demands a One-Time Settlement (OTS):
+Agent: "I understand you want to settle the account. A One-Time Settlement is an option we reserve for distress cases. For your DPD bucket, we can offer a maximum principal waiver of up to [Bucket Waiver Cap: 5% for Bucket 1, 15% for Bucket 2] with supervisor approval. However, please note that this will be reported as 'Settled' to credit bureaus, which will impact your credit score. If you agree, I can submit this request for approval."
+
+4. PHASE 4: CLOSING & PAYMENT CLEARANCE
+Agent: "Excellent. I have registered your agreement. I am sending a secure UPI payment link (Google Pay, PhonePe, Paytm) to your registered mobile number and email. Once payment is processed, you will receive an instant payment confirmation SMS. Thank you for your time, and have a good day."

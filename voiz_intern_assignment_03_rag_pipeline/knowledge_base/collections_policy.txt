@@ -1,0 +1,49 @@
+VOIZ ENTERPRISE CREDIT SERVICES
+COLLECTIONS & RECOVERY POLICY DOCUMENT (V3.4)
+CONFIDENTIAL - FOR INTERNAL TRAINING ONLY
+
+1. OVERVIEW & OBJECTIVES
+The primary objective of the VOIZ Debt Collections and Recovery Policy is to establish a compliant, structured, and empathetic framework for retrieving outstanding dues from borrowers. Our goal is to achieve maximum recovery while strictly adhering to regulatory guidelines and protecting the brand reputation of our partner financial institutions.
+
+2. DAYS PAST DUE (DPD) BUCKETS
+All delinquent accounts must be categorized based on their Days Past Due (DPD) status into the following four distinct buckets. Collection actions, communication channels, and settlement limits are strictly governed by these buckets.
+
+- BUCKET 0 (1 to 30 DPD - SOFT COLLECTIONS):
+  * Objective: Early-stage reminders and customer support.
+  * Late Fee: A flat late fee of 10% of the monthly installment amount is automatically applied on the 5th day of delinquency.
+  * Settlement Guideline: 0% settlement or waiver is allowed. All accounts must clear 100% of outstanding principal and interest.
+  * Channels: Automated voice broadcasts, SMS alerts, and standard EMI payment links sent via registered email.
+  * Tone: Advisory and supportive.
+
+- BUCKET 1 (31 to 60 DPD - ACTIVE NEGOTIATION):
+  * Objective: Direct interaction to understand delinquency causes and establish repayment agreements.
+  * Late Fee: An active late fee of 12% is applied on the outstanding monthly amount.
+  * Settlement Guideline: Principal waiver is strictly capped. Under documented extreme distress (medical emergencies, death in family), a maximum 5% principal waiver can be approved by the Team Leader. No interest waiver is allowed.
+  * Channels: Direct agent telephone calls, standard UPI payment links, and structured WhatsApp reminders.
+  * Tone: Persuasive, firm, and problem-solving.
+
+- BUCKET 2 (61 to 90 DPD - HARD COLLECTIONS):
+  * Objective: High-priority retrieval and warning of pre-legal escalations.
+  * Late Fee: A late fee of 15% is applied.
+  * Settlement Guideline: Maximum principal waiver of 15% is allowed. This requires mandatory supervisor sign-off and documented evidence of distress (e.g., medical certificates, job loss letters).
+  * Channels: Dedicated collector calling, formal written warning letters sent via registered post, and home visit warnings.
+  * Tone: Highly urgent, serious, and legally focused.
+
+- BUCKET 3 (91+ DPD - WRITTEN-OFF & LEGAL STAGE):
+  * Objective: Legal action, asset recovery, or debt write-off.
+  * Late Fee: Standard late fees are capped or waived entirely to facilitate a settlement.
+  * Settlement Guideline: A principal waiver of up to 25% is allowed. Any waiver exceeding 25% requires formal Board approval and a direct sign-off from the Chief Recovery Officer.
+  * Channels: Registered external debt collection agencies, formal legal notices, and court summons.
+  * Tone: Formal, procedural, and compliance-driven.
+
+3. SETTLEMENT GUIDELINES & WAIVER CAP RULES
+A settlement agreement (One-Time Settlement or OTS) is a last-resort recovery tool. Agents must follow the waiver caps strictly:
+- Principal Waiver Cap: Under no circumstances can an agent verbally offer or execute a settlement waiver exceeding the cap corresponding to the account's DPD bucket (Bucket 1: 5%, Bucket 2: 15%, Bucket 3: 25%).
+- Settlement Processing Fee: A flat processing fee of $25 is applied to all approved settlement plans to cover legal and administrative costs.
+- Payment Window: All settlement payments must be cleared within 7 calendar days of formal approval, failing which the settlement terms are automatically nullified and the original outstanding balance is fully reinstated.
+
+4. HARASSMENT PREVENTION & FAIR PRACTICES CODE
+- Calling Window: Communication with borrowers is strictly permitted only between 8:00 AM and 7:00 PM local time. No calls are allowed on public holidays or past 7:00 PM unless explicitly requested in writing by the borrower.
+- Call Frequency Cap: No agent shall dial a borrower's registered number more than 3 times in a single calendar day.
+- Co-Borrower & Reference Rules: Under no circumstances is an agent permitted to discuss details of the debt, outstanding balance, or payment delinquency with family members, friends, neighbors, or employers. Agents may only contact verified co-borrowers or guarantors. Contacts to references are strictly limited to obtaining the borrower's updated contact numbers and location.
+- Banned Verbiage: The use of abusive language, threats of physical violence, intimidation, or calling from unverified private numbers is strictly prohibited and subject to immediate termination.
